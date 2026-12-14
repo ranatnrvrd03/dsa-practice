@@ -17,3 +17,5 @@ JavaScript ile veri yapıları ve algoritma soruları (NeetCode 150).
 | 5 | [Top K Frequent Elements](array-hashing/top-k-frequent.js) | Arrays & Hashing | Map ile say + sırala | O(n log n) | O(n) |
 
 | 6 | [Product of Array Except Self](array-hashing/product-except-self.js) | Arrays & Hashing | Sol çarpım × sağ çarpım | O(n) | O(1) |
+
+| 7 | [Valid Parentheses](stack/valid-parentheses.js) | Stack | Açılışı push, kapanışta pop + eşleştir | O(n) | O(n) |
