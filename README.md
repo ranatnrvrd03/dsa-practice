@@ -13,3 +13,5 @@ JavaScript ile veri yapıları ve algoritma soruları (NeetCode 150).
 | 3 | [Two Sum](array-hashing/two-sum.js) | Arrays & Hashing | Map ile tamamlayıcıyı ara | O(n) | O(n) |
 
 | 4 | [Group Anagrams](array-hashing/group-anagrams.js) | Arrays & Hashing | Sıralı harfler = anahtar | O(n·k log k) | O(n·k) |
+
+| 5 | [Top K Frequent Elements](array-hashing/top-k-frequent.js) | Arrays & Hashing | Map ile say + sırala | O(n log n) | O(n) |
