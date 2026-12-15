@@ -21,3 +21,5 @@ JavaScript ile veri yapıları ve algoritma soruları (NeetCode 150).
 | 7 | [Valid Parentheses](stack/valid-parentheses.js) | Stack | Açılışı push, kapanışta pop + eşleştir | O(n) | O(n) |
 
 | 8 | [Min Stack](stack/min-stack.js) | Stack | Minimum geçmişini ikinci stack'te tut | O(1) | O(n) |
+
+| 9 | [Evaluate Reverse Polish Notation](stack/eval-rpn.js) | Stack | Sayıyı push, işlemde son ikisini pop | O(n) | O(n) |
