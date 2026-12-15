@@ -19,3 +19,5 @@ JavaScript ile veri yapıları ve algoritma soruları (NeetCode 150).
 | 6 | [Product of Array Except Self](array-hashing/product-except-self.js) | Arrays & Hashing | Sol çarpım × sağ çarpım | O(n) | O(1) |
 
 | 7 | [Valid Parentheses](stack/valid-parentheses.js) | Stack | Açılışı push, kapanışta pop + eşleştir | O(n) | O(n) |
+
+| 8 | [Min Stack](stack/min-stack.js) | Stack | Minimum geçmişini ikinci stack'te tut | O(1) | O(n) |
