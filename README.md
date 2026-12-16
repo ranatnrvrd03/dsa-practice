@@ -23,3 +23,5 @@ JavaScript ile veri yapıları ve algoritma soruları (NeetCode 150).
 | 8 | [Min Stack](stack/min-stack.js) | Stack | Minimum geçmişini ikinci stack'te tut | O(1) | O(n) |
 
 | 9 | [Evaluate Reverse Polish Notation](stack/eval-rpn.js) | Stack | Sayıyı push, işlemde son ikisini pop | O(n) | O(n) |
+
+| 10 | [Daily Temperatures](stack/daily-temperatures.js) | Stack | Monotonic stack, gün numarası tut | O(n) | O(n) |
