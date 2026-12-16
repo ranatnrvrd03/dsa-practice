@@ -27,3 +27,5 @@ JavaScript ile veri yapıları ve algoritma soruları (NeetCode 150).
 | 10 | [Daily Temperatures](stack/daily-temperatures.js) | Stack | Monotonic stack, gün numarası tut | O(n) | O(n) |
 
 | 11 | [Car Fleet](stack/car-fleet.js) | Stack | Konuma göre sırala, öndeki filonun süresiyle karşılaştır | O(n log n) | O(n) |
+
+| 12 | [Remove All Adjacent Duplicates](stack/remove-duplicates.js) | Stack | Üstteki aynıysa pop, değilse push | O(n) | O(n) |
