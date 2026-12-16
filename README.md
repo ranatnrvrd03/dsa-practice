@@ -25,3 +25,5 @@ JavaScript ile veri yapıları ve algoritma soruları (NeetCode 150).
 | 9 | [Evaluate Reverse Polish Notation](stack/eval-rpn.js) | Stack | Sayıyı push, işlemde son ikisini pop | O(n) | O(n) |
 
 | 10 | [Daily Temperatures](stack/daily-temperatures.js) | Stack | Monotonic stack, gün numarası tut | O(n) | O(n) |
+
+| 11 | [Car Fleet](stack/car-fleet.js) | Stack | Konuma göre sırala, öndeki filonun süresiyle karşılaştır | O(n log n) | O(n) |
