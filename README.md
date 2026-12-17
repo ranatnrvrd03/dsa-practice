@@ -29,3 +29,5 @@ JavaScript ile veri yapıları ve algoritma soruları (NeetCode 150).
 | 11 | [Car Fleet](stack/car-fleet.js) | Stack | Konuma göre sırala, öndeki filonun süresiyle karşılaştır | O(n log n) | O(n) |
 
 | 12 | [Remove All Adjacent Duplicates](stack/remove-duplicates.js) | Stack | Üstteki aynıysa pop, değilse push | O(n) | O(n) |
+
+| 13 | [Implement Queue using Stacks](queue/queue-using-stacks.js) | Queue | Giriş/çıkış stack'i, boşalınca ters çevir | O(1) amortize | O(n) |
